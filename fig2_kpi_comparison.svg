@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" style="background:#ffffff; font-family:Arial, sans-serif;">
+<text x="440.0" y="28" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">Figure 2: Performance Benchmark: Conventional Reactive vs. AI Predictive MPC</text>
+<rect x="540" y="50" width="16" height="16" fill="#94a3b8" rx="2"/>
+<text x="564" y="63" font-size="12" fill="#334155">Conventional Reactive EMS</text>
+<rect x="730" y="50" width="16" height="16" fill="#0284c7" rx="2"/>
+<text x="754" y="63" font-size="12" font-weight="bold" fill="#0369a1">AI Predictive MPC</text>
+<line x1="80" y1="320.0" x2="840" y2="320.0" stroke="#f1f5f9" stroke-width="1.2"/>
+<text x="72" y="324.0" font-size="10" text-anchor="end" fill="#64748b">0%</text>
+<line x1="80" y1="270.0" x2="840" y2="270.0" stroke="#f1f5f9" stroke-width="1.2"/>
+<text x="72" y="274.0" font-size="10" text-anchor="end" fill="#64748b">25%</text>
+<line x1="80" y1="220.0" x2="840" y2="220.0" stroke="#f1f5f9" stroke-width="1.2"/>
+<text x="72" y="224.0" font-size="10" text-anchor="end" fill="#64748b">50%</text>
+<line x1="80" y1="170.0" x2="840" y2="170.0" stroke="#f1f5f9" stroke-width="1.2"/>
+<text x="72" y="174.0" font-size="10" text-anchor="end" fill="#64748b">75%</text>
+<line x1="80" y1="120.0" x2="840" y2="120.0" stroke="#f1f5f9" stroke-width="1.2"/>
+<text x="72" y="124.0" font-size="10" text-anchor="end" fill="#64748b">100%</text>
+<line x1="80" y1="80.0" x2="840" y2="80.0" stroke="#f1f5f9" stroke-width="1.2"/>
+<text x="72" y="84.0" font-size="10" text-anchor="end" fill="#64748b">120%</text>
+<line x1="80" y1="320" x2="840" y2="320" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="129.0" y="120.0" width="42" height="200.0" fill="#94a3b8" rx="3"/>
+<text x="150.0" y="112.0" font-size="11" text-anchor="middle" fill="#475569">16.0%</text>
+<rect x="179.0" y="195.40574282147315" width="42" height="124.59425717852686" fill="#0284c7" rx="3"/>
+<text x="200.0" y="187.40574282147315" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">10.0%</text>
+<rect x="151.0" y="86.0" width="48" height="20" fill="#10b981" rx="10"/>
+<text x="175.0" y="100.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">-37.7%</text>
+<text x="175.0" y="342" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Renewable Curtailment</text>
+<rect x="319.0" y="120.0" width="42" height="200.0" fill="#94a3b8" rx="3"/>
+<text x="340.0" y="112.0" font-size="11" text-anchor="middle" fill="#475569">335.0cycles</text>
+<rect x="369.0" y="128.05970149253733" width="42" height="191.94029850746267" fill="#0284c7" rx="3"/>
+<text x="390.0" y="120.05970149253733" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">321.5cycles</text>
+<rect x="341.0" y="86.0" width="48" height="20" fill="#10b981" rx="10"/>
+<text x="365.0" y="100.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">-4.0%</text>
+<text x="365.0" y="342" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Battery Cycling (EFC)</text>
+<rect x="509.0" y="120.0" width="42" height="200.0" fill="#94a3b8" rx="3"/>
+<text x="530.0" y="112.0" font-size="11" text-anchor="middle" fill="#475569">47395.7$</text>
+<rect x="559.0" y="195.23781713346753" width="42" height="124.76218286653247" fill="#0284c7" rx="3"/>
+<text x="580.0" y="187.23781713346753" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">29565.9$</text>
+<rect x="531.0" y="86.0" width="48" height="20" fill="#10b981" rx="10"/>
+<text x="555.0" y="100.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">-37.6%</text>
+<text x="555.0" y="342" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Operating Cost</text>
+<rect x="699.0" y="120.0" width="42" height="200.0" fill="#94a3b8" rx="3"/>
+<text x="720.0" y="112.0" font-size="11" text-anchor="middle" fill="#475569">140.0kW</text>
+<rect x="749.0" y="151.69773587600886" width="42" height="168.30226412399114" fill="#0284c7" rx="3"/>
+<text x="770.0" y="143.69773587600886" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">117.8kW</text>
+<rect x="721.0" y="86.0" width="48" height="20" fill="#10b981" rx="10"/>
+<text x="745.0" y="100.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">-15.8%</text>
+<text x="745.0" y="342" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Peak Grid Import</text>
+<text x="40" y="200.0" font-size="11" text-anchor="middle" fill="#64748b" transform="rotate(-90 40 200.0)">Normalized Ratio (% of Baseline)</text>
+</svg>
